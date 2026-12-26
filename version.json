@@ -1,0 +1,14 @@
+{
+    "version":  "1.3.0",
+    "date":  "2026-12-26",
+    "fichiers":  [
+                     {
+                         "nom":  "TestFTTH.apk",
+                         "sha256":  "DC7904ECE8D47A0431A96829FC77F7CDEABC835B6CF64429E9D01CF99B003EAF"
+                     },
+                     {
+                         "nom":  "TestFTTH-Installation.exe",
+                         "sha256":  "6D3BFC46278A66236C95461E479482BCCC3DAB3DC3EC73B4ED13E26EFFBD7F34"
+                     }
+                 ]
+}

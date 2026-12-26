@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-gcAlFkAKzDmNhOxzIWk8MDqb+HRVp+6GdiB25IRt/qw='; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Test FTTH 1.3.0 : téléchargement et mise à jour pour Android et Windows.">
+<title>Test FTTH</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23083d4a'/%3E%3Cpath d='M4 16h7c8 0 5-9 17-9M11 16h17M11 16c8 0 5 9 17 9' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#0d1f25;--soft:#4e6068;--line:#c9d4d8;--tint:#edf3f5;--act:#075467;--on:#fff;--ok:#0b6b3a;--okbg:#e4f5ea}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1518;--ink:#eaf2f4;--soft:#a3b5bb;--line:#33454c;--tint:#16242a;--act:#7fd0e4;--on:#06242c;--ok:#7cdca2;--okbg:#12382a}}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",Roboto,"Noto Sans Arabic",Tahoma,Arial,sans-serif}[lang=ar]{line-height:1.85}
+.tete{background:#083d4a}.tete div{max-width:900px;margin:auto;padding:10px 16px;display:flex;gap:4px;justify-content:flex-end}
+button{font:inherit;font-weight:600;min-height:44px;padding:8px 14px;border:0;border-radius:7px;background:none;color:#fff;cursor:pointer}button[aria-pressed=true]{background:#fff;color:#083d4a}
+:focus-visible{outline:3px solid #f0a51e;outline-offset:2px}
+main{max-width:900px;margin:auto;padding:36px 16px}section+section{margin-top:72px}section[hidden]+section{margin-top:0}
+h1,h2,h3{line-height:1.25;margin:0;text-wrap:balance}h1{font-size:clamp(30px,5.5vw,46px)}h2{font-size:clamp(21px,3vw,26px);margin-top:44px}p,ol,ul{margin:10px 0;max-width:68ch}ol,ul{padding-inline-start:24px}li{margin:6px 0}
+.chapo{font-size:19px;color:var(--soft)}.note{color:var(--soft);font-size:15px}
+.etat{background:var(--okbg);color:var(--ok);font-weight:600;border-radius:7px;padding:10px 16px;max-width:none}
+.partage{display:grid;grid-template-columns:150px 1fr;margin-top:26px;align-items:center}
+.partage>svg{width:100%;height:100%;min-height:260px}.partage path{fill:none;stroke:var(--act);stroke-width:4;vector-effect:non-scaling-stroke}[dir=rtl] .partage>svg{transform:scaleX(-1)}
+.sorties{display:grid;gap:16px}.sorties>div{border:1.5px solid var(--line);border-radius:7px;padding:16px 18px;display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:center}
+h3{font-size:20px}.sorties p{margin:0}.btn{grid-column:2;grid-row:1/3;background:var(--act);color:var(--on);font-weight:600;text-decoration:none;border-radius:7px;padding:11px 18px;min-height:46px;text-align:center}
+@media(hover:hover){.btn:hover{filter:brightness(1.15)}}
+.deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 40px}
+code{font:.9em Consolas,Menlo,monospace;background:var(--tint);border-radius:4px;padding:1px 5px;overflow-wrap:anywhere}
+pre{background:#0d1f25;color:#eaf2f4;border-radius:7px;padding:13px 15px;overflow-x:auto;font:14.5px/1.6 Consolas,Menlo,monospace;text-align:left}
+li code{white-space:nowrap}dl{margin:14px 0}dt{font-weight:600}dd{margin:2px 0 12px}
+footer{border-top:1px solid var(--line);margin-top:44px;padding-top:12px}
+@media(max-width:640px){.partage{grid-template-columns:34px 1fr}.sorties>div{grid-template-columns:1fr}.btn{grid-column:1;grid-row:auto;margin-top:10px}}
+</style>
+</head>
+<body>
+<div class="tete"><div role="group" aria-label="Langue / Language / اللغة"><button data-l="fr" lang="fr">Français</button><button data-l="en" lang="en">English</button><button data-l="ar" lang="ar">العربية</button></div></div>
+<main>
+<section lang="fr" dir="ltr">
+<h1>Mettre à jour Test FTTH</h1>
+<p class="chapo">Dernière version : 1.3.0, du 26 décembre 2026</p>
+<p class="etat" role="status" data-neuf="Vous avez la version {V}. Une mise à jour est disponible." data-ajour="Vous avez la version {V}. Votre application est à jour." hidden></p>
+<p>Installez la nouvelle version par-dessus l'ancienne : vos résultats et votre classement sont conservés.</p>
+<div class="partage"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H30C70 50 55 24 100 24M30 50C70 50 55 76 100 76"/></svg>
+<div class="sorties">
+<div><h3>Android</h3><p class="note">Android 8 ou plus récent · <bdi>93 Ko</bdi></p><a class="btn" href="TestFTTH.apk" download>Télécharger pour Android</a></div>
+<div><h3>Windows</h3><p class="note">Windows 10 ou 11 · <bdi>238 Ko</bdi></p><a class="btn" href="TestFTTH-Installation.exe" download>Télécharger pour Windows</a></div>
+</div></div>
+<h2>Nouveautés</h2>
+<ul><li>Un lien « Chercher une mise à jour » en bas de l'écran, avec le numéro de votre version.</li><li>Classement plus sûr : les résultats impossibles sont refusés et les résultats douteux portent la mention « À vérifier ».</li><li>Le chronomètre ne se rallonge plus si l'horloge de l'appareil est reculée.</li></ul>
+<div class="deux"><div><h2>Mettre à jour sur Android</h2><ol><li>Terminez le test en cours, puis fermez l'application.</li><li>Touchez « Télécharger pour Android », puis ouvrez le fichier <code dir="ltr">TestFTTH.apk</code>.</li><li>Si Android le demande, autorisez l'installation depuis votre navigateur.</li><li>Touchez « Mettre à jour » ou « Installer ». Ne désinstallez pas l'ancienne version : cela effacerait vos résultats.</li></ol></div><div><h2>Mettre à jour sur Windows</h2><ol><li>Terminez le test en cours, puis fermez l'application.</li><li>Cliquez sur « Télécharger pour Windows », puis ouvrez <code dir="ltr">TestFTTH-Installation.exe</code>.</li><li>Acceptez l'installation. Il ne faut pas de droits d'administrateur.</li><li>Ouvrez Test FTTH comme d'habitude.</li></ol></div></div>
+<h2>Pourquoi un avertissement peut apparaître</h2>
+<p>Windows : le fichier n'a pas de signature d'éditeur reconnu. Le navigateur ou Windows peut donc dire que ce fichier est inconnu, ou que Windows a protégé l'ordinateur. Ce message ne prouve ni que le fichier est dangereux, ni qu'il est sûr. Continuez seulement si vous faites confiance à la personne qui vous a donné l'adresse de ce site. Pour continuer : « Informations complémentaires », puis « Exécuter quand même ».</p><p>Android : l'application ne vient pas du Play Store, Play Protect peut donc vous avertir. Elle ne demande aucune autorisation, même pas l'accès à Internet. Android vérifie qu'une mise à jour porte la même signature que l'application déjà installée.</p><p>Dans certains pays (Brésil, Indonésie, Singapour, Thaïlande), Android limite depuis le 30 septembre 2026 les applications dont l'auteur n'est pas vérifié par Google. Google prévoit d'étendre cette règle au monde entier à partir de 2027.</p>
+<h2>Vérifier le fichier</h2>
+<p>Chaque fichier a une empreinte SHA-256. Si elle est identique, le téléchargement est complet et n'a pas changé.</p>
+<dl><dt><bdi>TestFTTH.apk</bdi></dt><dd><code dir="ltr">DC7904ECE8D47A0431A96829FC77F7CDEABC835B6CF64429E9D01CF99B003EAF</code></dd><dt><bdi>TestFTTH-Installation.exe</bdi></dt><dd><code dir="ltr">6D3BFC46278A66236C95461E479482BCCC3DAB3DC3EC73B4ED13E26EFFBD7F34</code></dd></dl>
+<p>Sur Windows, ouvrez PowerShell dans le dossier du fichier, puis tapez :</p><pre dir="ltr">Get-FileHash "TestFTTH-Installation.exe" -Algorithm SHA256</pre>
+<p>Pour une vérification plus sûre, demandez l'empreinte au responsable par un autre moyen : une personne qui modifierait ce site pourrait aussi modifier les empreintes affichées ici.</p>
+<footer><p class="note">Application indépendante, sans lien avec les constructeurs cités dans les questions. Ce site ne contient ni publicité ni outil de suivi. GitHub, qui l'héberge, reçoit comme tout hébergeur l'adresse IP des visiteurs.</p></footer>
+</section>
+<section lang="en" dir="ltr">
+<h1>Update FTTH test</h1>
+<p class="chapo">Latest version: 1.3.0, 26 December 2026</p>
+<p class="etat" role="status" data-neuf="You have version {V}. An update is available." data-ajour="You have version {V}. Your application is up to date." hidden></p>
+<p>Install the new version over the old one: your results and your ranking are kept.</p>
+<div class="partage"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H30C70 50 55 24 100 24M30 50C70 50 55 76 100 76"/></svg>
+<div class="sorties">
+<div><h3>Android</h3><p class="note">Android 8 or later · <bdi>93 KB</bdi></p><a class="btn" href="TestFTTH.apk" download>Download for Android</a></div>
+<div><h3>Windows</h3><p class="note">Windows 10 or 11 · <bdi>238 KB</bdi></p><a class="btn" href="TestFTTH-Installation.exe" download>Download for Windows</a></div>
+</div></div>
+<h2>What is new</h2>
+<ul><li>A &quot;Check for an update&quot; link at the bottom of the screen, with your version number.</li><li>Safer ranking: impossible results are rejected and doubtful results are marked &quot;To check&quot;.</li><li>The timer no longer gets longer if the device clock is moved back.</li></ul>
+<div class="deux"><div><h2>Update on Android</h2><ol><li>Finish the current test, then close the application.</li><li>Tap &quot;Download for Android&quot;, then open the file <code dir="ltr">TestFTTH.apk</code>.</li><li>If Android asks, allow installation from your browser.</li><li>Tap &quot;Update&quot; or &quot;Install&quot;. Do not uninstall the old version: that would delete your results.</li></ol></div><div><h2>Update on Windows</h2><ol><li>Finish the current test, then close the application.</li><li>Click &quot;Download for Windows&quot;, then open <code dir="ltr">TestFTTH-Installation.exe</code>.</li><li>Accept the installation. Administrator rights are not needed.</li><li>Open FTTH test as usual.</li></ol></div></div>
+<h2>Why a warning may appear</h2>
+<p>Windows: the file is not signed by a recognised publisher. The browser or Windows may therefore say that the file is unknown or that it protected your PC. This message proves neither that the file is dangerous nor that it is safe. Continue only if you trust the person who gave you the address of this site. To continue: &quot;More info&quot;, then &quot;Run anyway&quot;.</p><p>Android: the application does not come from the Play Store, so Play Protect may warn you. It asks for no permission, not even Internet access. Android checks that an update has the same signature as the installed application.</p><p>In some countries (Brazil, Indonesia, Singapore, Thailand), since 30 September 2026 Android restricts applications whose author has not been verified by Google. Google plans to extend this rule worldwide from 2027.</p>
+<h2>Check the file</h2>
+<p>Each file has a SHA-256 fingerprint. If it is identical, the download is complete and has not changed.</p>
+<dl><dt><bdi>TestFTTH.apk</bdi></dt><dd><code dir="ltr">DC7904ECE8D47A0431A96829FC77F7CDEABC835B6CF64429E9D01CF99B003EAF</code></dd><dt><bdi>TestFTTH-Installation.exe</bdi></dt><dd><code dir="ltr">6D3BFC46278A66236C95461E479482BCCC3DAB3DC3EC73B4ED13E26EFFBD7F34</code></dd></dl>
+<p>On Windows, open PowerShell in the folder of the file, then type:</p><pre dir="ltr">Get-FileHash "TestFTTH-Installation.exe" -Algorithm SHA256</pre>
+<p>For a safer check, ask the organiser for the fingerprint by another channel: someone who changed this site could also change the fingerprints shown here.</p>
+<footer><p class="note">Independent application, not linked to the vendors mentioned in the questions. This site has no advertising and no tracking tool. GitHub, which hosts it, receives visitors' IP addresses, as any host does.</p></footer>
+</section>
+<section lang="ar" dir="rtl">
+<h1>تحديث اختبار FTTH</h1>
+<p class="chapo">أحدث نسخة: 1.3.0 بتاريخ 26 ديسمبر 2026</p>
+<p class="etat" role="status" data-neuf="لديك النسخة {V}. يتوفر تحديث." data-ajour="لديك النسخة {V}. تطبيقك محدّث." hidden></p>
+<p>ثبّت النسخة الجديدة فوق القديمة: تبقى نتائجك وترتيبك محفوظة.</p>
+<div class="partage"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H30C70 50 55 24 100 24M30 50C70 50 55 76 100 76"/></svg>
+<div class="sorties">
+<div><h3>أندرويد</h3><p class="note">أندرويد 8 أو أحدث · <bdi>93 ك.ب</bdi></p><a class="btn" href="TestFTTH.apk" download>تنزيل لأندرويد</a></div>
+<div><h3>ويندوز</h3><p class="note">ويندوز 10 أو 11 · <bdi>238 ك.ب</bdi></p><a class="btn" href="TestFTTH-Installation.exe" download>تنزيل لويندوز</a></div>
+</div></div>
+<h2>الجديد</h2>
+<ul><li>رابط «البحث عن تحديث» أسفل الشاشة مع رقم نسختك.</li><li>ترتيب أكثر أمانًا: تُرفض النتائج المستحيلة وتظهر عبارة «للتحقق» عند النتائج المشكوك فيها.</li><li>لم يعد وقت الاختبار يطول عند إرجاع ساعة الجهاز إلى الوراء.</li></ul>
+<div class="deux"><div><h2>التحديث على أندرويد</h2><ol><li>أنهِ الاختبار الجاري ثم أغلق التطبيق.</li><li>اضغط على «تنزيل لأندرويد» ثم افتح الملف <code dir="ltr">TestFTTH.apk</code>.</li><li>إذا طلب أندرويد ذلك، فاسمح بالتثبيت من متصفحك.</li><li>اضغط على «تحديث» أو «تثبيت». لا تحذف النسخة القديمة لأن ذلك يمسح نتائجك.</li></ol></div><div><h2>التحديث على ويندوز</h2><ol><li>أنهِ الاختبار الجاري ثم أغلق التطبيق.</li><li>انقر على «تنزيل لويندوز» ثم افتح <code dir="ltr">TestFTTH-Installation.exe</code>.</li><li>وافق على التثبيت. لا تحتاج إلى صلاحيات المسؤول.</li><li>افتح اختبار FTTH كالمعتاد.</li></ol></div></div>
+<h2>لماذا قد يظهر تحذير</h2>
+<p>ويندوز: الملف غير موقّع من ناشر معروف، لذلك قد يقول المتصفح أو ويندوز إن الملف مجهول أو إنه حمى حاسوبك. هذه الرسالة لا تثبت أن الملف خطير ولا أنه آمن. تابع فقط إذا كنت تثق بالشخص الذي أعطاك عنوان هذا الموقع. للمتابعة: «مزيد من المعلومات» ثم «التشغيل على أي حال».</p><p>أندرويد: التطبيق ليس من متجر Play، لذلك قد يحذرك Play Protect. لا يطلب التطبيق أي إذن، ولا حتى الاتصال بالإنترنت. ويتحقق أندرويد من أن التحديث يحمل توقيع التطبيق المثبّت نفسه.</p><p>في بعض البلدان (البرازيل وإندونيسيا وسنغافورة وتايلاند) يقيّد أندرويد منذ 30 سبتمبر 2026 التطبيقات التي لم تتحقق Google من هوية صاحبها. وتخطط Google لتوسيع هذه القاعدة إلى العالم كله ابتداءً من 2027.</p>
+<h2>التحقق من الملف</h2>
+<p>لكل ملف بصمة SHA-256. إذا كانت مطابقة فالتنزيل كامل ولم يتغير الملف.</p>
+<dl><dt><bdi>TestFTTH.apk</bdi></dt><dd><code dir="ltr">DC7904ECE8D47A0431A96829FC77F7CDEABC835B6CF64429E9D01CF99B003EAF</code></dd><dt><bdi>TestFTTH-Installation.exe</bdi></dt><dd><code dir="ltr">6D3BFC46278A66236C95461E479482BCCC3DAB3DC3EC73B4ED13E26EFFBD7F34</code></dd></dl>
+<p>في ويندوز، افتح PowerShell في مجلد الملف ثم اكتب:</p><pre dir="ltr">Get-FileHash "TestFTTH-Installation.exe" -Algorithm SHA256</pre>
+<p>لتحقق أكثر أمانًا، اطلب البصمة من المسؤول بوسيلة أخرى: من يغيّر هذا الموقع يمكنه أيضًا تغيير البصمات المعروضة هنا.</p>
+<footer><p class="note">تطبيق مستقل لا علاقة له بالشركات المذكورة في الأسئلة. لا يحتوي هذا الموقع على إعلانات ولا على أدوات تتبع. وتتلقى GitHub التي تستضيفه عنوان IP للزوار مثل أي مستضيف.</p></footer>
+</section>
+</main>
+<script>
+// L'application ouvre cette page avec #v=version&l=langue. Cette partie de l'adresse reste dans le navigateur
+const h = new URLSearchParams(location.hash.slice(1)), v = h.get('v'), dispo = '1.3.0', LG = ['fr', 'en', 'ar'], S = [...document.querySelectorAll('main>section')];
+const nombre = s => s.split('.').reduce((a, x) => a * 1000 + +x, 0);
+const choisir = l => {
+  for (const s of S) s.hidden = s.lang !== l;
+  for (const b of document.querySelectorAll('[data-l]')) b.setAttribute('aria-pressed', b.dataset.l === l);
+  document.documentElement.lang = l; document.title = S.find(s => s.lang === l).querySelector('h1').textContent;
+};
+if (/^\d{1,3}\.\d{1,3}\.\d{1,3}$/.test(v || '')) for (const s of S) { const p = s.querySelector('.etat'), d = nombre(v) < nombre(dispo) ? p.dataset.neuf : p.dataset.ajour; p.textContent = d.replace('{V}', v); p.hidden = false; }
+document.addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (b) choisir(b.dataset.l); });
+choisir(LG.includes(h.get('l')) ? h.get('l') : LG.find(l => navigator.language.startsWith(l)) || 'fr');
+</script>
+</body>
+</html>
