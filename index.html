@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DwGiDot09mRoNywmwZUYj4IbcS60FBmal5brBsonZG0='; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-R0eO74BXgKBgfAFxJ/BUtScdLonE2sArjdRx0RcNJsA='; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Gestion et suivi FTTH 1.4.0 : téléchargement et mise à jour pour Android et Windows.">
+<meta name="description" content="Gestion et suivi FTTH 1.5.0 : téléchargement et mise à jour pour Android et Windows.">
 <title>Gestion et suivi FTTH</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23083d4a'/%3E%3Cpath d='M4 16h7c8 0 5-9 17-9M11 16h17M11 16c8 0 5 9 17 9' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
 <style>
@@ -27,9 +27,7 @@ h3{font-size:20px}.sorties p{margin:0}.btn{grid-column:2;grid-row:1/3;background
 @media(hover:hover){.btn:hover{filter:brightness(1.15)}}
 .deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 40px}
 code{font:.9em Consolas,Menlo,monospace;background:var(--tint);border-radius:4px;padding:1px 5px;overflow-wrap:anywhere}
-pre{background:#0d1f25;color:#eaf2f4;border-radius:7px;padding:13px 15px;overflow-x:auto;font:14.5px/1.6 Consolas,Menlo,monospace;text-align:left}
-li code{white-space:nowrap}dl{margin:14px 0}dt{font-weight:600}dd{margin:2px 0 12px}
-footer{border-top:1px solid var(--line);margin-top:44px;padding-top:12px}
+li code{white-space:nowrap}
 @media(max-width:640px){.partage{grid-template-columns:34px 1fr}.sorties>div{grid-template-columns:1fr}.btn{grid-column:1;grid-row:auto;margin-top:10px}}
 </style>
 </head>
@@ -38,48 +36,48 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding-top:12px}
 <main>
 <section lang="fr" dir="ltr">
 <h1>Mettre à jour Gestion et suivi FTTH</h1>
-<p class="chapo">Dernière version : 1.4.0, du 26 décembre 2026</p>
+<p class="chapo">Dernière version : 1.5.0, du 27 décembre 2026</p>
 <p class="etat" role="status" data-neuf="Vous avez la version {V}. Une mise à jour est disponible." data-ajour="Vous avez la version {V}. Votre application est à jour." hidden></p>
 <p>Installez la nouvelle version par-dessus l'ancienne : vos résultats et votre classement sont conservés.</p>
 <div class="partage"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H30C70 50 55 24 100 24M30 50C70 50 55 76 100 76"/></svg>
 <div class="sorties">
-<div><h3>Android</h3><p class="note">Android 8 ou plus récent · <bdi>93 Ko</bdi></p><a class="btn" href="TestFTTH.apk" download>Télécharger pour Android</a></div>
-<div><h3>Windows</h3><p class="note">Windows 10 ou 11 · <bdi>238 Ko</bdi></p><a class="btn" href="TestFTTH-Installation.exe" download>Télécharger pour Windows</a></div>
+<div><h3>Android</h3><p class="note">Android 8 ou plus récent · <bdi>113 Ko</bdi></p><a class="btn" href="TestFTTH.apk" download>Télécharger pour Android</a></div>
+<div><h3>Windows</h3><p class="note">Windows 10 ou 11 · <bdi>298 Ko</bdi></p><a class="btn" href="TestFTTH-Installation.exe" download>Télécharger pour Windows</a></div>
 </div></div>
 <h2>Nouveautés</h2>
-<ul><li>Test FTTH s'appelle maintenant « Gestion et suivi FTTH ». C'est la même application : vos résultats et votre classement sont conservés.</li><li>Depuis la version 1.3.0 : recherche de mise à jour en bas de l'écran, classement plus sûr et chronomètre mieux protégé.</li></ul>
+<ul><li>Nouveau thème « Équipements FiberHome » : 24 questions sur le matériel, les commandes, le dépannage et UNM2000, avec le manuel et la page.</li><li>16 questions sur l'étude et la recette d'un réseau FTTH, réparties dans les thèmes existants.</li><li>Vos résultats, votre classement et les anciens codes de test restent valables. Pour ouvrir un test qui contient ces nouvelles questions, les participants doivent aussi avoir la version 1.5.0.</li></ul>
 <div class="deux"><div><h2>Mettre à jour sur Android</h2><ol><li>Terminez le test en cours, puis fermez l'application.</li><li>Touchez « Télécharger pour Android », puis ouvrez le fichier <code dir="ltr">TestFTTH.apk</code>.</li><li>Si Android le demande, autorisez l'installation depuis votre navigateur.</li><li>Touchez « Mettre à jour » ou « Installer ». Ne désinstallez pas l'ancienne version : cela effacerait vos résultats.</li></ol></div><div><h2>Mettre à jour sur Windows</h2><ol><li>Terminez le test en cours, puis fermez l'application.</li><li>Cliquez sur « Télécharger pour Windows », puis ouvrez <code dir="ltr">TestFTTH-Installation.exe</code>.</li><li>Acceptez l'installation. Il ne faut pas de droits d'administrateur.</li><li>Ouvrez « Gestion et suivi FTTH » depuis le Bureau. Ce raccourci remplace l'ancien, « Test FTTH ».</li></ol></div></div>
 <h2>Pourquoi un avertissement peut apparaître</h2>
 <p>Windows : le fichier n'a pas de signature d'éditeur reconnu. Le navigateur ou Windows peut donc dire que ce fichier est inconnu, ou que Windows a protégé l'ordinateur. Ce message ne prouve ni que le fichier est dangereux, ni qu'il est sûr. Continuez seulement si vous faites confiance à la personne qui vous a donné l'adresse de ce site. Pour continuer : « Informations complémentaires », puis « Exécuter quand même ».</p><p>Android : l'application ne vient pas du Play Store, Play Protect peut donc vous avertir. Elle ne demande aucune autorisation, même pas l'accès à Internet. Android vérifie qu'une mise à jour porte la même signature que l'application déjà installée.</p><p>Dans certains pays (Brésil, Indonésie, Singapour, Thaïlande), Android limite depuis le 30 septembre 2026 les applications dont l'auteur n'est pas vérifié par Google. Google prévoit d'étendre cette règle au monde entier à partir de 2027.</p>
 </section>
 <section lang="en" dir="ltr">
 <h1>Update FTTH management and monitoring</h1>
-<p class="chapo">Latest version: 1.4.0, 26 December 2026</p>
+<p class="chapo">Latest version: 1.5.0, 27 December 2026</p>
 <p class="etat" role="status" data-neuf="You have version {V}. An update is available." data-ajour="You have version {V}. Your application is up to date." hidden></p>
 <p>Install the new version over the old one: your results and your ranking are kept.</p>
 <div class="partage"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H30C70 50 55 24 100 24M30 50C70 50 55 76 100 76"/></svg>
 <div class="sorties">
-<div><h3>Android</h3><p class="note">Android 8 or later · <bdi>93 KB</bdi></p><a class="btn" href="TestFTTH.apk" download>Download for Android</a></div>
-<div><h3>Windows</h3><p class="note">Windows 10 or 11 · <bdi>238 KB</bdi></p><a class="btn" href="TestFTTH-Installation.exe" download>Download for Windows</a></div>
+<div><h3>Android</h3><p class="note">Android 8 or later · <bdi>113 KB</bdi></p><a class="btn" href="TestFTTH.apk" download>Download for Android</a></div>
+<div><h3>Windows</h3><p class="note">Windows 10 or 11 · <bdi>298 KB</bdi></p><a class="btn" href="TestFTTH-Installation.exe" download>Download for Windows</a></div>
 </div></div>
 <h2>What is new</h2>
-<ul><li>FTTH test is now called &quot;FTTH management and monitoring&quot;. It is the same application: your results and your ranking are kept.</li><li>Since version 1.3.0: update check at the bottom of the screen, safer ranking and better protected timer.</li></ul>
+<ul><li>New &quot;FiberHome equipment&quot; topic: 24 questions on hardware, commands, troubleshooting and UNM2000, with the manual and the page.</li><li>16 questions on the design and acceptance of an FTTH network, spread over the existing topics.</li><li>Your results, your ranking and the old test codes remain valid. To open a test that contains these new questions, participants also need version 1.5.0.</li></ul>
 <div class="deux"><div><h2>Update on Android</h2><ol><li>Finish the current test, then close the application.</li><li>Tap &quot;Download for Android&quot;, then open the file <code dir="ltr">TestFTTH.apk</code>.</li><li>If Android asks, allow installation from your browser.</li><li>Tap &quot;Update&quot; or &quot;Install&quot;. Do not uninstall the old version: that would delete your results.</li></ol></div><div><h2>Update on Windows</h2><ol><li>Finish the current test, then close the application.</li><li>Click &quot;Download for Windows&quot;, then open <code dir="ltr">TestFTTH-Installation.exe</code>.</li><li>Accept the installation. Administrator rights are not needed.</li><li>Open &quot;Gestion et suivi FTTH&quot; from the desktop. This shortcut replaces the old one, &quot;Test FTTH&quot;.</li></ol></div></div>
 <h2>Why a warning may appear</h2>
 <p>Windows: the file is not signed by a recognised publisher. The browser or Windows may therefore say that the file is unknown or that it protected your PC. This message proves neither that the file is dangerous nor that it is safe. Continue only if you trust the person who gave you the address of this site. To continue: &quot;More info&quot;, then &quot;Run anyway&quot;.</p><p>Android: the application does not come from the Play Store, so Play Protect may warn you. It asks for no permission, not even Internet access. Android checks that an update has the same signature as the installed application.</p><p>In some countries (Brazil, Indonesia, Singapore, Thailand), since 30 September 2026 Android restricts applications whose author has not been verified by Google. Google plans to extend this rule worldwide from 2027.</p>
 </section>
 <section lang="ar" dir="rtl">
 <h1>تحديث تطبيق إدارة ومتابعة FTTH</h1>
-<p class="chapo">أحدث نسخة: 1.4.0 بتاريخ 26 ديسمبر 2026</p>
+<p class="chapo">أحدث نسخة: 1.5.0 بتاريخ 27 ديسمبر 2026</p>
 <p class="etat" role="status" data-neuf="لديك النسخة {V}. يتوفر تحديث." data-ajour="لديك النسخة {V}. تطبيقك محدّث." hidden></p>
 <p>ثبّت النسخة الجديدة فوق القديمة: تبقى نتائجك وترتيبك محفوظة.</p>
 <div class="partage"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H30C70 50 55 24 100 24M30 50C70 50 55 76 100 76"/></svg>
 <div class="sorties">
-<div><h3>أندرويد</h3><p class="note">أندرويد 8 أو أحدث · <bdi>93 ك.ب</bdi></p><a class="btn" href="TestFTTH.apk" download>تنزيل لأندرويد</a></div>
-<div><h3>ويندوز</h3><p class="note">ويندوز 10 أو 11 · <bdi>238 ك.ب</bdi></p><a class="btn" href="TestFTTH-Installation.exe" download>تنزيل لويندوز</a></div>
+<div><h3>أندرويد</h3><p class="note">أندرويد 8 أو أحدث · <bdi>113 ك.ب</bdi></p><a class="btn" href="TestFTTH.apk" download>تنزيل لأندرويد</a></div>
+<div><h3>ويندوز</h3><p class="note">ويندوز 10 أو 11 · <bdi>298 ك.ب</bdi></p><a class="btn" href="TestFTTH-Installation.exe" download>تنزيل لويندوز</a></div>
 </div></div>
 <h2>الجديد</h2>
-<ul><li>أصبح اسم «اختبار FTTH» الآن «إدارة ومتابعة FTTH». التطبيق هو نفسه: تبقى نتائجك وترتيبك محفوظة.</li><li>منذ النسخة 1.3.0: البحث عن تحديث أسفل الشاشة، وترتيب أكثر أمانًا، وحماية أفضل لوقت الاختبار.</li></ul>
+<ul><li>موضوع جديد «أجهزة FiberHome»: 24 سؤالًا حول العتاد والأوامر وإصلاح الأعطال و UNM2000، مع ذكر الدليل والصفحة.</li><li>16 سؤالًا حول دراسة شبكة FTTH واستلامها، موزعة على المواضيع الموجودة.</li><li>تبقى نتائجك وترتيبك ورموز الاختبارات القديمة صالحة. ولفتح اختبار يحتوي على هذه الأسئلة الجديدة يحتاج المشاركون أيضًا إلى النسخة 1.5.0.</li></ul>
 <div class="deux"><div><h2>التحديث على أندرويد</h2><ol><li>أنهِ الاختبار الجاري ثم أغلق التطبيق.</li><li>اضغط على «تنزيل لأندرويد» ثم افتح الملف <code dir="ltr">TestFTTH.apk</code>.</li><li>إذا طلب أندرويد ذلك، فاسمح بالتثبيت من متصفحك.</li><li>اضغط على «تحديث» أو «تثبيت». لا تحذف النسخة القديمة لأن ذلك يمسح نتائجك.</li></ol></div><div><h2>التحديث على ويندوز</h2><ol><li>أنهِ الاختبار الجاري ثم أغلق التطبيق.</li><li>انقر على «تنزيل لويندوز» ثم افتح <code dir="ltr">TestFTTH-Installation.exe</code>.</li><li>وافق على التثبيت. لا تحتاج إلى صلاحيات المسؤول.</li><li>افتح «Gestion et suivi FTTH» من سطح المكتب. يحل هذا الاختصار محل القديم «Test FTTH».</li></ol></div></div>
 <h2>لماذا قد يظهر تحذير</h2>
 <p>ويندوز: الملف غير موقّع من ناشر معروف، لذلك قد يقول المتصفح أو ويندوز إن الملف مجهول أو إنه حمى حاسوبك. هذه الرسالة لا تثبت أن الملف خطير ولا أنه آمن. تابع فقط إذا كنت تثق بالشخص الذي أعطاك عنوان هذا الموقع. للمتابعة: «مزيد من المعلومات» ثم «التشغيل على أي حال».</p><p>أندرويد: التطبيق ليس من متجر Play، لذلك قد يحذرك Play Protect. لا يطلب التطبيق أي إذن، ولا حتى الاتصال بالإنترنت. ويتحقق أندرويد من أن التحديث يحمل توقيع التطبيق المثبّت نفسه.</p><p>في بعض البلدان (البرازيل وإندونيسيا وسنغافورة وتايلاند) يقيّد أندرويد منذ 30 سبتمبر 2026 التطبيقات التي لم تتحقق Google من هوية صاحبها. وتخطط Google لتوسيع هذه القاعدة إلى العالم كله ابتداءً من 2027.</p>
@@ -87,7 +85,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding-top:12px}
 </main>
 <script>
 // L'application ouvre cette page avec #v=version&l=langue. Cette partie de l'adresse reste dans le navigateur
-const h = new URLSearchParams(location.hash.slice(1)), v = h.get('v'), dispo = '1.4.0', LG = ['fr', 'en', 'ar'], S = [...document.querySelectorAll('main>section')];
+const h = new URLSearchParams(location.hash.slice(1)), v = h.get('v'), dispo = '1.5.0', LG = ['fr', 'en', 'ar'], S = [...document.querySelectorAll('main>section')];
 const nombre = s => s.split('.').reduce((a, x) => a * 1000 + +x, 0);
 const choisir = l => {
   for (const s of S) s.hidden = s.lang !== l;
